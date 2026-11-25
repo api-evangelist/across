@@ -109,18 +109,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 23.6** — emerging · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 22.9** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
-| Operational transparency | 13.2 |
+| Operational transparency | 14.3 |
 | Developer ergonomics | 50.0 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 11.2** — agent-aware
+**Agent readiness 12.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -145,6 +145,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | half (partial credit) |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 20.5** — Payments
 
